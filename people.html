@@ -105,202 +105,27 @@
 </head>
 <body>
 
- <header>
-    <div class="container nav-container">
-        <a href="index.html" class="brand">
-            <!-- 👇 শুধু এই লাইনটি আপডেট হবে -->
-            <img id="siteLogo" src="darklogo.png" alt="SATAR Group Logo" style="height: 45px; width: auto;">
-    
-        </a>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                <img id="siteLogo" src="darklogo.png" alt="SATAR Group Logo" style="height: 45px; width: auto;">
+            </a>
 
-        <!-- Mobile Menu Toggle Button -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
 
-        <ul class="nav-links" id="navMenu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="research.html">Research</a></li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="people.html">People</a></li>
-    <li><a href="resource.html">Resources</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><button class="theme-toggle-btn" id="themeBtn">☀ Light</button></li>
-</ul>
-        
-    </div>
-</header>
-    <main class="container">
-        <section class="page-intro">
-            <h1 class="page-title">People</h1>
-            <p class="lead-text">Team leads, and researchers behind the SATAR Group.</p>
-        </section>
-
-        <!-- Section 1: Team Leads (2 Members) -->
-        <div class="section-label">Team Leads</div>
-       <div class="lead-grid">
-            
-            <!-- Team Lead 1 -->
-            <div class="profile-card">
-                <div class="profile-header">
-                    <img src="tahabhai.jpeg" alt="Lead 1 Photo" class="profile-img">
-                    <div class="profile-title">
-                        <h3>Mohammad Taha Khan</h3>
-                        <span>Team Lead</span>
-                    </div>
-                </div>
-                <div class="profile-links">
-                    <a href="https://www.linkedin.com/in/mohammad-taha-khan" target="_blank">LinkedIn</a>
-                    <a href="https://www.researchgate.net/profile/Mohammad-Taha-Khan" target="_blank">ResearchGate</a>
-                    <a href="https://orcid.org/0009-0000-7215-4170" target="_blank">ORCID</a>
-                </div>
-            </div>
-
-            <!-- Team Lead 2 -->
-            <div class="profile-card">
-                <div class="profile-header">
-                    <img src="apu.jpeg" alt="Lead 2 Photo" class="profile-img">
-                    <div class="profile-title">
-                        <h3>Syeda Umme Kulsum Sadia</h3>
-                        <span>Team Lead</span>
-                    </div>
-                </div>
-                <div class="profile-links">
-                    <a href="https://www.linkedin.com/in/syeda-umme-kulsum-sadia" target="_blank">LinkedIn</a>
-                    <a href="https://www.researchgate.net/profile/Syeda-Umme-Kulsum-Sadia" target="_blank">ResearchGate</a>
-                    <a href="https://orcid.org" target="_blank">ORCID</a>
-                </div>
-            </div>
-
+            <ul class="nav-links" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="people.html" class="active">People</a></li>
+                <li><a href="resource.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="theme-toggle-btn" id="themeBtn">☀ Light</button></li>
+            </ul>
         </div>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>People | SATAR Group</title>
-    <link rel="stylesheet" href="style.css?v=bw1">
-    <style>
-        /* Team Profile Custom Layout */
-        .lead-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
+    </header>
 
-        .profile-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 1.8rem;
-            display: flex;
-            flex-direction: column;
-            transition: border-color 0.2s ease, transform 0.2s ease;
-        }
-
-        .profile-card:hover {
-            border-color: var(--border-hover);
-            transform: translateY(-3px);
-        }
-
-        .profile-header {
-            display: flex;
-            gap: 1.2rem;
-            align-items: center;
-            margin-bottom: 1.2rem;
-        }
-
-        .profile-img {
-            width: 85px;
-            height: 85px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 1px solid var(--border);
-            background: #111;
-        }
-
-        .profile-title h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.25rem;
-            color: #fff;
-            margin-bottom: 0.2rem;
-        }
-
-        .profile-title span {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            display: block;
-        }
-
-        .profile-focus {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-            line-height: 1.5;
-            margin-bottom: 1.2rem;
-            flex-grow: 1;
-        }
-
-        /* Academic / Social Links */
-        .profile-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-            border-top: 1px solid var(--border);
-            padding-top: 1rem;
-        }
-
-        .profile-links a {
-            font-size: 0.75rem;
-            color: #ffffff;
-            border: 1px solid var(--border);
-            padding: 0.25rem 0.6rem;
-            border-radius: 3px;
-            transition: all 0.2s ease;
-            text-decoration: none;
-        }
-
-        .profile-links a:hover {
-            background: #ffffff;
-            color: #000000;
-            border-color: #ffffff;
-        }
-
-        .section-label {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.4rem;
-            color: #fff;
-            margin-bottom: 1.5rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 0.5rem;
-        }
-    </style>
-</head>
-<body>
-
- <header>
-    <div class="container nav-container">
-        <a href="index.html" class="brand">
-            <!-- 👇 শুধু এই লাইনটি আপডেট হবে -->
-            <img id="siteLogo" src="darklogo.png" alt="SATAR Group Logo" style="height: 45px; width: auto;">
-    
-        </a>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
-
-        <ul class="nav-links" id="navMenu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="research.html">Research</a></li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="people.html">People</a></li>
-    <li><a href="resource.html">Resources</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><button class="theme-toggle-btn" id="themeBtn">☀ Light</button></li>
-</ul>
-        
-    </div>
-</header>
     <main class="container">
         <section class="page-intro">
             <h1 class="page-title">People</h1>
@@ -309,7 +134,7 @@
 
         <!-- Section 1: Team Leads (2 Members) -->
         <div class="section-label">Team Leads</div>
-       <div class="lead-grid">
+        <div class="lead-grid">
             
             <!-- Team Lead 1 -->
             <div class="profile-card">
@@ -345,7 +170,7 @@
 
         </div>
 
-<!-- Section 2: Researchers (5 Members) -->
+        <!-- Section 2: Researchers (5 Members) -->
         <div class="section-label">Researchers</div>
         <div class="grid" style="margin-bottom: 5rem;">
 
@@ -428,41 +253,21 @@
     </main>
 
     <footer>
-        <div class="container"><p>&copy; 2026 SATAR Group. Department of Nuclear Engineering.</p></div>
+        <div class="container">
+            <p>&copy; 2026 SATAR Group. Department of Nuclear Engineering.</p>
+        </div>
     </footer>
-<script>
-    const menuBtn = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
 
-    if(menuBtn && navMenu) {
-        menuBtn.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-        });
-    }
-</script>
-    
-</script>
-    <script src="theme.js"></script>
-</body>
-</html>
+    <script>
+        const menuBtn = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
 
-    </main>
-
-    <footer>
-        <div class="container"><p>&copy; 2026 SATAR Group. Department of Nuclear Engineering.</p></div>
-    </footer>
-<script>
-    const menuBtn = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-
-    if(menuBtn && navMenu) {
-        menuBtn.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-        });
-    }
-</script>
-    
-</script>
+        if (menuBtn && navMenu) {
+            menuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        }
+    </script>
     <script src="theme.js"></script>
 </body>
 </html>
